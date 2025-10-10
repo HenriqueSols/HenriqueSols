@@ -17,6 +17,6 @@ Desenvolvedor focado em soluções com Python, Java e HTML. Apaixonado por tecno
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hyago-Araujo&show_icons=true&theme=radical" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hyago-Araujo&layout=compact&theme=radical" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=HenriqueSols&show_icons=true&theme=radical" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenriqueSols&layout=compact&theme=radical" />
 </div>
