@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Olá, eu sou Henrique Soares
 
-<!--
-**HenriqueSols/HenriqueSols** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+Desenvolvedor focado em soluções com Python, Java e HTML. Apaixonado por tecnologia, aprendizado contínuo e projetos que fazem a diferença.
 
-Here are some ideas to get you started:
+- 🔭 Atualmente trabalhando com automações em Python e aplicações web em Java
+- 🌱 Aprendendo mais sobre frameworks modernos e boas práticas de desenvolvimento
+- 💬 Pergunte-me sobre desenvolvimento backend, estrutura de dados e HTML semântico
+- 📫 Contato: henrique.soares.ribeiro@escola.pr.gov.br
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tecnologias que uso
+
+![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
+![Java](https://img.shields.io/badge/-Java-black?style=flat-square&logo=java)
+![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5)
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hyago-Araujo&show_icons=true&theme=radical" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hyago-Araujo&layout=compact&theme=radical" />
+</div>
